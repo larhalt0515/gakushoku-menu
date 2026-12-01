@@ -1,0 +1,116 @@
+{
+ "schema": 2,
+ "pv": 5,
+ "raw": [
+  {
+   "name": "豚肉の旨辛みそ炒め",
+   "price": 297,
+   "sizes": {},
+   "energy": 281,
+   "protein": 20.5,
+   "fat": 15.5,
+   "carb": 16.9,
+   "category": "主菜"
+  },
+  {
+   "name": "ありがう",
+   "price": 297,
+   "sizes": {},
+   "energy": 245,
+   "protein": 17.4,
+   "fat": 17.4,
+   "carb": 4.7,
+   "category": "その他"
+  },
+  {
+   "name": "とり天おろしだれ",
+   "price": 297,
+   "sizes": {},
+   "energy": 297,
+   "protein": 17.2,
+   "fat": 16.9,
+   "carb": 18.8,
+   "category": "その他"
+  },
+  {
+   "name": "ハンバーグガーリックオニオン",
+   "price": 253,
+   "sizes": {},
+   "energy": 230,
+   "protein": 15.1,
+   "fat": 11.4,
+   "carb": 15.5,
+   "category": "主菜"
+  },
+  {
+   "name": "カツ玉丼",
+   "price": 528,
+   "sizes": {},
+   "energy": 700,
+   "protein": 20.3,
+   "fat": 24.7,
+   "carb": 101.4,
+   "category": "丼"
+  },
+  {
+   "name": "ありがう",
+   "price": 616,
+   "sizes": {},
+   "energy": 442,
+   "protein": 19.0,
+   "fat": 0.9,
+   "carb": 93.8,
+   "category": "その他"
+  },
+  {
+   "name": "そぼろあんかけうどん",
+   "price": 550,
+   "sizes": {},
+   "energy": 559,
+   "protein": 23.1,
+   "fat": 12.2,
+   "carb": 89.7,
+   "category": "麺"
+  },
+  {
+   "name": "ありがう",
+   "price": 550,
+   "sizes": {},
+   "energy": 613,
+   "protein": 24.5,
+   "fat": 23.5,
+   "carb": 76.0,
+   "category": "その他"
+  },
+  {
+   "name": "しまほっけ焼き",
+   "price": 253,
+   "sizes": {},
+   "energy": 61,
+   "protein": 12.8,
+   "fat": 0.9,
+   "carb": 0.4,
+   "category": "主菜"
+  },
+  {
+   "name": "かき揚げうどん",
+   "price": 396,
+   "sizes": {},
+   "energy": 457,
+   "protein": 11.2,
+   "fat": 4.2,
+   "carb": 93.4,
+   "category": "麺"
+  },
+  {
+   "name": "ロースカツカレー",
+   "price": 528,
+   "sizes": {},
+   "energy": 787,
+   "protein": 20.5,
+   "fat": 29.2,
+   "carb": 112.6,
+   "category": "丼"
+  }
+ ]
+}
