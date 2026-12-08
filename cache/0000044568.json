@@ -1,0 +1,124 @@
+{
+ "schema": 2,
+ "pv": 5,
+ "raw": [
+  {
+   "name": "豚肉チンジャオ黒胡椒炒め",
+   "price": 297,
+   "sizes": {},
+   "energy": 208,
+   "protein": 16.1,
+   "fat": 12.0,
+   "carb": 10.5,
+   "category": "主菜"
+  },
+  {
+   "name": "ありがう",
+   "price": 297,
+   "sizes": {},
+   "energy": 446,
+   "protein": 19.1,
+   "fat": 31.4,
+   "carb": 21.7,
+   "category": "その他"
+  },
+  {
+   "name": "胡麻だれハンバーグ",
+   "price": 253,
+   "sizes": {},
+   "energy": 314,
+   "protein": 15.2,
+   "fat": 21.0,
+   "carb": 15.1,
+   "category": "主菜"
+  },
+  {
+   "name": "ロースカツおろしポン酢",
+   "price": 297,
+   "sizes": {},
+   "energy": 387,
+   "protein": 15.2,
+   "fat": 26.0,
+   "carb": 22.6,
+   "category": "主菜"
+  },
+  {
+   "name": "ねぎとろ丼",
+   "price": 583,
+   "sizes": {
+    "中": 583,
+    "小": 495,
+    "大": 715
+   },
+   "energy": 538,
+   "protein": 22.6,
+   "fat": 12.9,
+   "carb": 85.6,
+   "category": "丼"
+  },
+  {
+   "name": "ありがう",
+   "price": 583,
+   "sizes": {
+    "中": 583,
+    "小": 495,
+    "大": 715
+   },
+   "energy": 819,
+   "protein": 19.7,
+   "fat": 34.6,
+   "carb": 108.4,
+   "category": "その他"
+  },
+  {
+   "name": "鶏天うどん",
+   "price": 473,
+   "sizes": {},
+   "energy": 518,
+   "protein": 21.6,
+   "fat": 10.5,
+   "carb": 84.7,
+   "category": "麺"
+  },
+  {
+   "name": "ありがう",
+   "price": 583,
+   "sizes": {},
+   "energy": 712,
+   "protein": 25.2,
+   "fat": 35.3,
+   "carb": 72.1,
+   "category": "その他"
+  },
+  {
+   "name": "さば味噌煮",
+   "price": 253,
+   "sizes": {},
+   "energy": 272,
+   "protein": 13.0,
+   "fat": 19.5,
+   "carb": 8.8,
+   "category": "小鉢"
+  },
+  {
+   "name": "唐揚げカレー",
+   "price": 528,
+   "sizes": {},
+   "energy": 763,
+   "protein": 18.9,
+   "fat": 25.6,
+   "carb": 114.8,
+   "category": "丼"
+  },
+  {
+   "name": "かき揚げうどん",
+   "price": 396,
+   "sizes": {},
+   "energy": 457,
+   "protein": 11.2,
+   "fat": 4.2,
+   "carb": 93.4,
+   "category": "麺"
+  }
+ ]
+}
