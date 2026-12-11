@@ -1,0 +1,182 @@
+{
+ "schema": 2,
+ "pv": 5,
+ "raw": [
+  {
+   "name": "ありがう",
+   "price": 341,
+   "sizes": {},
+   "energy": 446,
+   "protein": 19.1,
+   "fat": 31.4,
+   "carb": 21.7,
+   "category": "その他"
+  },
+  {
+   "name": "ありがう",
+   "price": 528,
+   "sizes": {
+    "中": 528,
+    "小": 440,
+    "大": 660
+   },
+   "energy": 819,
+   "protein": 19.7,
+   "fat": 34.6,
+   "carb": 108.4,
+   "category": "その他"
+  },
+  {
+   "name": "ねぎとろ丼",
+   "price": 583,
+   "sizes": {
+    "中": 583,
+    "小": 495,
+    "大": 715
+   },
+   "energy": 538,
+   "protein": 22.6,
+   "fat": 12.9,
+   "carb": 85.6,
+   "category": "丼"
+  },
+  {
+   "name": "ありがう",
+   "price": 583,
+   "sizes": {
+    "中": 583,
+    "小": 495,
+    "大": 715
+   },
+   "energy": 712,
+   "protein": 25.2,
+   "fat": 35.3,
+   "carb": 72.1,
+   "category": "その他"
+  },
+  {
+   "name": "豚汁",
+   "price": 110,
+   "sizes": {},
+   "energy": 71,
+   "protein": 4.8,
+   "fat": 3.0,
+   "carb": 8.0,
+   "category": "汁物"
+  },
+  {
+   "name": "さば味噌煮",
+   "price": 253,
+   "sizes": {},
+   "energy": 204,
+   "protein": 16.6,
+   "fat": 14.4,
+   "carb": 6.8,
+   "category": "小鉢"
+  },
+  {
+   "name": "唐揚げカレー",
+   "price": 528,
+   "sizes": {},
+   "energy": 763,
+   "protein": 18.9,
+   "fat": 25.6,
+   "carb": 114.8,
+   "category": "丼"
+  },
+  {
+   "name": "蒸し鶏わかめサラダ",
+   "price": 132,
+   "sizes": {},
+   "energy": 32,
+   "protein": 5.2,
+   "fat": 0.5,
+   "carb": 2.5,
+   "category": "サラダ"
+  },
+  {
+   "name": "ライス",
+   "price": 187,
+   "sizes": {
+    "中": 187,
+    "大": 231,
+    "小": 143
+   },
+   "energy": 343,
+   "protein": 5.5,
+   "fat": 0.7,
+   "carb": 81.6,
+   "category": "ご飯"
+  },
+  {
+   "name": "オニオン&コールスローサラダ",
+   "price": 99,
+   "sizes": {},
+   "energy": 88,
+   "protein": 0.9,
+   "fat": 7.5,
+   "carb": 4.7,
+   "category": "サラダ"
+  },
+  {
+   "name": "じゃガリバタ",
+   "price": 99,
+   "sizes": {},
+   "energy": 98,
+   "protein": 1.6,
+   "fat": 1.0,
+   "carb": 20.7,
+   "category": "その他"
+  },
+  {
+   "name": "グラタンコロッケ",
+   "price": 132,
+   "sizes": {},
+   "energy": 195,
+   "protein": 3.0,
+   "fat": 14.2,
+   "carb": 14.4,
+   "category": "その他"
+  },
+  {
+   "name": "牛肉コロッケ",
+   "price": 132,
+   "sizes": {},
+   "energy": 226,
+   "protein": 3.0,
+   "fat": 14.6,
+   "carb": 21.1,
+   "category": "その他"
+  },
+  {
+   "name": "味噌汁",
+   "price": 44,
+   "sizes": {},
+   "energy": 24,
+   "protein": 1.6,
+   "fat": 0.8,
+   "carb": 3.0,
+   "category": "汁物"
+  },
+  {
+   "name": "ふわふわロールケーキ",
+   "price": 220,
+   "sizes": {},
+   "energy": 136,
+   "protein": 2.8,
+   "fat": 7.6,
+   "carb": 13.6,
+   "category": "デザート"
+  },
+  {
+   "name": "焼きプリンタルト",
+   "price": 99,
+   "sizes": {},
+   "energy": 117,
+   "protein": 1.8,
+   "fat": 6.5,
+   "carb": 12.5,
+   "category": "デザート"
+  }
+ ]
+}
