@@ -1,0 +1,119 @@
+{
+ "schema": 2,
+ "pv": 5,
+ "raw": [
+  {
+   "name": "ジューシーメンチカツ",
+   "price": 341,
+   "sizes": {},
+   "energy": 579,
+   "protein": 19.2,
+   "fat": 41.0,
+   "carb": 36.8,
+   "category": "主菜"
+  },
+  {
+   "name": "豚肉の生姜焼き",
+   "price": 297,
+   "sizes": {},
+   "energy": 240,
+   "protein": 19.6,
+   "fat": 14.7,
+   "carb": 9.2,
+   "category": "主菜"
+  },
+  {
+   "name": "あじの磯辺揚げ",
+   "price": 253,
+   "sizes": {},
+   "energy": 251,
+   "protein": 10.3,
+   "fat": 14.7,
+   "carb": 19.6,
+   "category": "主菜"
+  },
+  {
+   "name": "チキンカツチリソース",
+   "price": 297,
+   "sizes": {},
+   "energy": 406,
+   "protein": 14.9,
+   "fat": 25.0,
+   "carb": 31.9,
+   "category": "主菜"
+  },
+  {
+   "name": "豚塩カルビ丼",
+   "price": 528,
+   "sizes": {},
+   "energy": 615,
+   "protein": 14.8,
+   "fat": 23.2,
+   "carb": 88.1,
+   "category": "丼"
+  },
+  {
+   "name": "チキン竜田丼",
+   "price": 583,
+   "sizes": {
+    "中": 583,
+    "大": 715
+   },
+   "energy": 764,
+   "protein": 23.5,
+   "fat": 27.6,
+   "carb": 108.9,
+   "category": "丼"
+  },
+  {
+   "name": "揚げワンタン麺",
+   "price": 550,
+   "sizes": {},
+   "energy": 534,
+   "protein": 18.8,
+   "fat": 14.2,
+   "carb": 83.6,
+   "category": "麺"
+  },
+  {
+   "name": "海老天うどん",
+   "price": 473,
+   "sizes": {},
+   "energy": 454,
+   "protein": 12.3,
+   "fat": 9.1,
+   "carb": 81.2,
+   "category": "麺"
+  },
+  {
+   "name": "さば塩焼き",
+   "price": 253,
+   "sizes": {},
+   "energy": 268,
+   "protein": 15.9,
+   "fat": 22.7,
+   "carb": 0.0,
+   "category": "主菜"
+  },
+  {
+   "name": "とんこつ醤油ラーメン",
+   "price": 550,
+   "sizes": {},
+   "energy": 521,
+   "protein": 22.5,
+   "fat": 15.0,
+   "carb": 73.8,
+   "category": "麺"
+  },
+  {
+   "name": "ロースカツカレー",
+   "price": 528,
+   "sizes": {},
+   "energy": 787,
+   "protein": 20.5,
+   "fat": 29.2,
+   "carb": 112.6,
+   "category": "丼"
+  }
+ ]
+}

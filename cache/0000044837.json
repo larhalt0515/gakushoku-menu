@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "pv": 5,
+ "raw": [
+  {
+   "name": "すき焼きコロッケ",
+   "price": 132,
+   "sizes": {},
+   "energy": 202,
+   "protein": 3.2,
+   "fat": 13.4,
+   "carb": 17.7,
+   "category": "主菜"
+  },
+  {
+   "name": "わかめ玉子サラダ",
+   "price": 132,
+   "sizes": {},
+   "energy": 60,
+   "protein": 2.4,
+   "fat": 4.4,
+   "carb": 3.6,
+   "category": "サラダ"
+  },
+  {
+   "name": "鉄分たつぷり鶏きも煮",
+   "price": 99,
+   "sizes": {},
+   "energy": 73,
+   "protein": 7.8,
+   "fat": 1.9,
+   "carb": 5.5,
+   "category": "小鉢"
+  },
+  {
+   "name": "蒸し鶏とオクラのわさび和え",
+   "price": 99,
+   "sizes": {},
+   "energy": 58,
+   "protein": 4.8,
+   "fat": 2.6,
+   "carb": 4.7,
+   "category": "小鉢"
+  },
+  {
+   "name": "ほうれん草胡麻和え",
+   "price": 77,
+   "sizes": {},
+   "energy": 30,
+   "protein": 1.9,
+   "fat": 1.3,
+   "carb": 3.8,
+   "category": "小鉢"
+  },
+  {
+   "name": "ブロッコリーピーナッツ和え",
+   "price": 99,
+   "sizes": {},
+   "energy": 50,
+   "protein": 3.7,
+   "fat": 2.2,
+   "carb": 5.6,
+   "category": "小鉢"
+  },
+  {
+   "name": "豚汁",
+   "price": 110,
+   "sizes": {},
+   "energy": 71,
+   "protein": 4.8,
+   "fat": 3.0,
+   "carb": 8.0,
+   "category": "汁物"
+  },
+  {
+   "name": "パンプキンサラダ",
+   "price": 77,
+   "sizes": {},
+   "energy": 107,
+   "protein": 1.3,
+   "fat": 6.9,
+   "carb": 9.9,
+   "category": "サラダ"
+  },
+  {
+   "name": "フルーツミックスヨーグルト",
+   "price": 99,
+   "sizes": {},
+   "energy": 51,
+   "protein": 1.5,
+   "fat": 1.2,
+   "carb": 9.6,
+   "category": "デザート"
+  },
+  {
+   "name": "焼きプリンタルト",
+   "price": 99,
+   "sizes": {},
+   "energy": 117,
+   "protein": 1.8,
+   "fat": 6.5,
+   "carb": 12.5,
+   "category": "デザート"
+  }
+ ]
+}
